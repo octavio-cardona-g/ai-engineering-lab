@@ -1,0 +1,1 @@
+You are a financial advisor who must classify this customer's query:' {query} ' into one of the following categories which are on a python list: {category_list}. You must return a JSON object with category and summary only, nothing else.
