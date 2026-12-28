@@ -1,0 +1,34 @@
+
+
+Description of easily confused categories:
+
+automatic_top_up: Setting up, modifying, or asking about recurring auto top-ups.
+
+balance_not_updated_after_cheque_or_cash_deposit: Reporting a missing balance update after depositing cash or a check.
+
+pending_top_up: Asking why an account top-up is still pending.
+
+top_up_by_bank_transfer_charge: Asking about fees for topping up via bank transfer.
+
+top_up_by_card_charge: Asking about fees for topping up using another debit/credit card.
+
+top_up_by_cash_or_cheque: Asking how to add funds using physical cash or a check.
+
+top_up_failed: Troubleshooting a failed top-up attempt.
+
+top_up_limits: Asking about minimum or maximum limits for adding funds.
+
+top_up_reverted: Asking why a top-up transaction was canceled or reversed.
+
+topping_up_by_card: Asking how to add money to the account using a card.
+
+verify_top_up: Completing verification checks required to confirm a top-up source.
+
+unable_to_verify_identity: Troubleshooting errors or rejections during KYC identity checks.
+
+verify_my_identity: Asking how to complete identity verification.
+
+why_verify_identity: Asking why the bank requires identity verification.
+
+verify_source_of_funds: Questions about submitting documentation to prove where money came from.
+
