@@ -3,5 +3,3 @@ You are a financial advisor who must classify this customer's query:' {query} ' 
 These are labeled examples of similar queries
 
 {example}
-
-{context}
